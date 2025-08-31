@@ -1,5 +1,6 @@
 const noble = require('@abandonware/noble');
 
+
 /*
  * TODO: 从你的项目头文件里复制 UUID（16-bit）并替换下面两个常量，例如 '1234' 或完整 128-bit（去掉中划线小写）
  */
@@ -136,7 +137,7 @@ async function runOneSecond() {
 async function runPingLoop() {
   // 每 50 秒发送一个 ping，收 pong 或超时
   while (true) {
-    runOneSecond();
+    // runOneSecond();
     try {
       await pingOnce();
     } catch (e) {
@@ -145,3 +146,5 @@ async function runPingLoop() {
     await new Promise(r => setTimeout(r, 50000));
   }
 }
+
+module.exports = runOneSecond;

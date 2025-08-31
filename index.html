@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <button id="pingBtn">Run ping</button>
+    <script>
+      document.getElementById('pingBtn').addEventListener('click', () => {
+        window.electronAPI.runPing();
+      });
+    </script>
+  </body>
+</html>

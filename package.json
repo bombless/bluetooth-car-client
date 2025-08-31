@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@abandonware/noble": "^1.9.2-26",
+    "electron": "^37.4.0",
+    "keypress": "^0.2.1"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  }
+}
